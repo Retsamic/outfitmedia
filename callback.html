@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Connected</title>
+<style>body{font:18px system-ui;margin:3em}code{font-size:15px;word-break:break-all;background:#eee;padding:8px;display:block}</style></head>
+<body><h2>Copy this code into the terminal</h2><code id="c"></code>
+<script>const p=new URLSearchParams(location.search);document.getElementById('c').textContent=p.get('code')||('error: '+(p.get('error_description')||p.get('error')||'no code'));</script>
+</body></html>
